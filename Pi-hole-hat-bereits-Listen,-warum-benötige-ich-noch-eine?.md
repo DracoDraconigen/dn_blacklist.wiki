@@ -1,0 +1,1 @@
+Nun einfach gesagt, diese Liste ist eine Ergänzung zu den bestehenden. Zwar wird es sicherlich einige doppelte einträge geben aber auch einige neue, da jede Blacklist andere Quellen hat. Des weiteren erkennt Pi hole doppelte einträge bereits beim einlesen.
