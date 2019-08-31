@@ -2,6 +2,6 @@ Welcome to the dn_blacklist wiki supportet by Draconigen.net!
 
 Language
 
-[[German]]
+[[German FAQ]]
 
-[[English]]
+[[English FAQ]]
